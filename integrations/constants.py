@@ -1,0 +1,4 @@
+MAPBOX_BASE_GEOCODE_URI = 'https://api.mapbox.com/search/geocode/v6/batch'
+METERS_PER_MILE = 1609.34
+MAX_RANGE_IN_MILES = 500
+MILES_MOVED_PER_GALLON = 10
