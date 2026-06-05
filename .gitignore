@@ -13,3 +13,5 @@ __pycache__/
 # Testing / Cache
 .pytest_cache/
 .mypy_cache/
+staticfiles/
+media/
